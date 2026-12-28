@@ -11,10 +11,8 @@
   "type": "module",
   "dependencies": {
     "@unhead/vue": "^3.4.3",
-    "core-js": "^3.51.0",
     "firebase": "^13.5.1",
     "pinia": "^4.0.3",
-    "strip-ansi": "^7.2.0",
     "vue": "^3.5.48",
     "vue-i18n": "^11.4.29",
     "vue-router": "^5.4.0"
