@@ -13,6 +13,9 @@ on:
       - main
       - master
 
+permissions:
+  contents: read
+
 jobs:
   lint_test:
 
@@ -23,12 +26,14 @@ jobs:
         # See supported Node.js release schedule at https://nodejs.org/en/about/releases/
     steps:
     - uses: actions/checkout@v7
+      with:
+        persist-credentials: false
     - name: Use Node.js ${{ matrix.node-version }}
       uses: actions/setup-node@v6
       with:
         node-version: ${{ matrix.node-version }}
         cache: 'yarn'
-    - run: yarn install
+    - run: yarn install --frozen-lockfile
     - run: yarn run lint
     - run: yarn run build
 
@@ -43,12 +48,14 @@ jobs:
         working-directory: functions
     steps:
     - uses: actions/checkout@v7
+      with:
+        persist-credentials: false
     - name: Use Node.js ${{ matrix.node-version }}
       uses: actions/setup-node@v6
       with:
         node-version: ${{ matrix.node-version }}
         cache: 'yarn'
         cache-dependency-path: functions/yarn.lock
-    - run: yarn install
+    - run: yarn install --frozen-lockfile
     - run: yarn run lint
     - run: yarn run build
