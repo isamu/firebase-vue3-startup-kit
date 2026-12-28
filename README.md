@@ -2,13 +2,13 @@
 
 ## 🎯 Purpose
 
-This is a Start-Up kit for a Firebase web project, which uses Vue3 and firebase 12.
+This is a Start-Up kit for a Firebase web project, which uses Vue3 and firebase 13.
 
 This package includes vite, vue-router, pinia, tailwindcss, prettier, vue-tsc
 
 ## 📋 Requirements
 
-- Node.js version 24 (used by CI and the Cloud Functions runtime).
+- Node.js version 24.12 or later in the 24 series (used by CI and the Cloud Functions runtime).
 
 ## 📖 Instruction
 
